@@ -1,11 +1,8 @@
 # Vision Statement
 
+## Who?
+Instructors, Students and visitor who participant of the eXceed camp.
+
 ## What is this product?
 
-## What is the problem?
-
-## What is the objective of this product?
-
-## Who benefit?
-
-## Why is it useful?
+## Vision
