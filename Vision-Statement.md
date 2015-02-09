@@ -4,7 +4,7 @@
 Instructors, Students and visitor who participant of the eXceed camp.
 
 ## What is this product? (Vision)
- - it's web application which is able to running on any browsers.
+ - it's web and web application which is able to running on any browsers.
  - Only member in the team can edit their description.
  - One voter can rate score for each team.
  - Voter can change their vote before time's up.
