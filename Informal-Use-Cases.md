@@ -1,4 +1,5 @@
-## Voter (Primary Actor: Voter)
+## Voter
+Primary Actor: Voter
 ### UC1 : Log in 
 Voter starts using application. System requests the voter to log in his/her name and password. Voter enters his/her name and password. System verifies the entered name and password and logs the voter into the system.
 
@@ -15,18 +16,22 @@ Voter sees group lists which show short description of each group. Voter selects
 Voter sees group lists and selects group that he/she wants to adjust score. System shows previous scores. Voter edits new range of score before time is up. System updates new scores.
 
 ## Group member
-### UC1 : Edit group information
-Voter selects his/her group. System shows editing function if voter belongs to group member. Group members edit their group description. System updates group information.
+### UC1 : Edit project information
+Voter selects his/her group. System shows editing function if voter belongs to group member. Group members edit their group description. System project information.
 
 ## Administrator
-### UC1 : Login
+Primary Actor: Administrator
+### UC1 : Log in
 Identify oneself as Administrator.
 
 ### UC2 : Start/End voting
-Have the right to initiate/close a voting session.
+Administrator sets the time duration of voting. He/She starts and ends voting session.
 
-### UC3 : Add group to system
-Have the right to Add/Edit group data to the system.
+### UC3 : Add project to system
+System shows the project lists. Administrator creates new project and enter project name and group member to each project. So, members can edit their own group information. Administrator can add or remove group member.
 
-### UC4 : Manage vote result
-Compute the voting result and Administrator can view the result of the vote.
+### UC4 : Edit project 
+Administrator can add or remove group member. He/she can edit project information like group member and add or remove topic information.
+
+### UC5 : Manage vote result
+System computes vote result and shows sorted score of all groups. Administrator can view the result of the vote..
