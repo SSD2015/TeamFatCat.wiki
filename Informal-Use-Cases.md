@@ -17,8 +17,9 @@ Voter sees group lists and selects group that he/she wants to adjust score. Syst
 ### UC6 : Edit group information
 Voter selects his/her group. System shows editing function if voter belongs to group member. Voter edits his/her group description. System updates group information.
 
-//GROUP
-//Group can edit their own group's description.
+##Group member
+### UC1 : Edit group information
+Member of the group can edit their own group's description.
 
 
 ## Administrator
