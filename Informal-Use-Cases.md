@@ -9,12 +9,14 @@ Voter can see the time left to vote.
 Voter chooses verify mode and scans provided symbols from booth by using his/her device. System verifies that group has been unlocked. Voter can start voting this group. 
 
 ### UC4 : Make votes
-Voter sees the group lists which show short description of each group. Voter selects group which was already unlocked. System shows project description and vote categories. Voter has to score to every vote categories. System confirms the vote has been completed. 
+Voter sees group lists which show short description of each group. Voter selects group which was already unlocked. System shows project description and vote categories. Voter has to score to every vote categories. System confirms vote has been completed. 
 
 //Voter can see all upcoming group's description and making a vote.
 
 ### UC5 :  Edit vote score 
-Voter can edit their voted vote before time is up.
+Voter sees group lists and selects group that he/she wants to adjust score. System shows previous scores. Voter edits new range of score before time is up. System confirms vote has been completed. 
+
+//Voter can edit their voted vote before time is up.
 
 
 
