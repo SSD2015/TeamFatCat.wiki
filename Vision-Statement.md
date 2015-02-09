@@ -18,3 +18,8 @@ Instructors, Students and visitor who participant of the eXceed camp.
 ## Why is this product useful?
  - it make voter can vote products of each team on his/her device.
  - 
+
+## Mock Up
+[[ img/mockup/1.jpg | height = 800px ]]
+[[ img/mockup/2.jpg | height = 800px ]]
+[[ img/mockup/3.jpg | height = 800px ]]
