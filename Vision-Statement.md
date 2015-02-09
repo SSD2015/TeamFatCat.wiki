@@ -4,21 +4,21 @@
 Instructors, Students and visitor who participant of the eXceed camp.
 
 ## What is this product? (Vision)
- - it's web and web application which is able to running on any browsers.
- - Only member in the team can edit their description.
- - One voter can rate score for each team.
- - Voter can change their vote before time's up.
- - There are 3 types of voter : Instructor, KU student ( year 1&2 ), guest.
- - Use QR code for verify checkpoint.
- - Reusable for next year.
- - simple and easy to use.
- - The vote duration can only be edited by Administrator.
- - announce the best team from each categories.
+ - Web application which is able to run on any browser
+ - Only member in the team can edit their description
+ - One voter can rate score for each team
+ - Voter can change their vote before time is up
+ - There are 3 types of voter: Instructor, CPE and SKE students (year 1 & 2), guest
+ - Use QR code for verify checkpoint
+ - Reusable for next year
+ - Simple and easy to use
+ - Vote time can only be edited by administrator
+ - Announce the best team from each categories after the vote is end
 
 ## Why is this product useful?
- - it make voter can vote products of each team on his/her device.
- - 
-
+ - Voter have to unlock the vote function before giving vote. Therefore they need to walk around the exhibition. 
+ - Voter can make score each project through his/her device
+ 
 ## Mock Up
 [[ img/mockup/1.jpg | height = 800px ]]
 [[ img/mockup/2.jpg | height = 800px ]]
