@@ -17,7 +17,7 @@ Voter sees group lists and selects group that he/she wants to adjust score. Syst
 
 ## Group member
 ### UC1 : Edit project information
-Voter selects his/her group. System shows editing function if voter belongs to group member. Group members edit their group description. System project information.
+Voter selects his/her group. System shows editing function if voter belongs to group member. Group members edit their group description. System shows project information.
 
 ## Administrator
 Primary Actor: Administrator
