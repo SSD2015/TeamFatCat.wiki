@@ -21,7 +21,7 @@ Voter selects his/her group. System shows editing function if voter belongs to g
 //Group can edit their own group's description.
 
 
-## System
+## Administrator
 ### UC1 : Login
 Identify oneself as Administrator.
 
