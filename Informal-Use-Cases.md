@@ -1,6 +1,5 @@
-# Use Cases
 ## Voter
-### UC1 : Login 
+### UC1 : Log in 
 Voter starts using application. System requests the voter to log in his/her name and password. Voter enters his/her name and password. System verifies the entered name and password and logs the voter into the system.
 
 ### UC2 : View time left
