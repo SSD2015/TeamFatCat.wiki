@@ -3,12 +3,13 @@
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
 
-## What is this product?
-
-## Vision
- - it's web application
- - Only member in the group can edit their description
- - One person per one vote
+## What is this product? (Vision)
+ - it's web application which is able to runing on any browsers.
+ - Only member in the group can edit their description.
+ - One user can vote ..
+ - There are 3 types of users ; Visitor(instructors, students, guest), Group member and Administrator.
+ - Voter can change their vote before time's up.
+ - Use QR code for verify checkpoint.
 
 ## What are requirements ? 
 - The instructors desire every participants to understand the projects. The participants need to walk around the exhibition and vote the projects they like
