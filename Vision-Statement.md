@@ -1,9 +1,7 @@
-# Vision Statement
-
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
 
-## What is this product? (Vision)
+## What is this product? 
  - Web application which is able to run on any browser
  - Only member in the team can edit their description
  - One voter can rate score for each team
