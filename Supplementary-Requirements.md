@@ -18,4 +18,4 @@
 - Most of application options are reconfigurable.
 - The data is stored in server.
 - Can be installed during eXceed camp.
-- Provide web interface.
+- Have web interface.
