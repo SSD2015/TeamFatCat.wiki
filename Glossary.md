@@ -1,23 +1,23 @@
-##### Instructor
+#### Instructor
 Kasetsart Universiry teachers and invited expert
 
-##### Student
+#### Student
 CPE and SKE year 1 students who create project and present in eXceed camp
 
-##### Organizer
+### Organizer
 CPE and SKE year 2 students who organize the eXceed camp and take care of year 1 students
 
-##### Voter 
+#### Voter 
 Instructors, students and organizers who log in this application and make vote the projects which is created by students
 
-##### Group Member
+#### Group Member
 The students who is a part of team. They can edit the information of their own group in this application
 
-##### Administrator
+#### Administrator
 The organizers who manage this application. They can add or remove anything in the program such as team member, time duration and group description.
 
-##### Score
+#### Score
 The range of vote which voters give from 1 star to 5 star
 
-##### Time Duration
+#### Time Duration
 Time limit for voting which is started and ended by administrator.
