@@ -6,8 +6,8 @@ Instructors, Students and visitor who participant of the eXceed camp.
 ## What is this product? (Vision)
  - it's web application which is able to runing on any browsers.
  - Only member in the group can edit their description.
- - One user can vote ..
- - There are 3 types of users ; Visitor(instructors, students, guest), Group member and Administrator.
+ - One voter can vote ..
+ - There are 3 types of voter ; Visitor(instructors, students, guest), Group member and Administrator.
  - Voter can change their vote before time's up.
  - Use QR code for verify checkpoint.
 
