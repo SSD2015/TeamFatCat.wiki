@@ -1,4 +1,4 @@
-# Non-functional requirements
+# Supplementary Requirements
 ## Functional
 - Make people walk through every booth.
 - Have a good Security and can't be cheated.
