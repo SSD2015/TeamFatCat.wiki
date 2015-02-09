@@ -8,7 +8,7 @@ Instructors, Students and visitor who participant of the eXceed camp.
  - Only member in the team can edit their description.
  - One voter can rate score for each team.
  - Voter can change their vote before time's up.
- - There are 3 types of voter ; Visitor(instructors, students, guest), Team member and Administrator.
+ - There are 3 types of voter : Instructor, KU student ( year 1&2 ), guest.
  - Use QR code for verify checkpoint.
  - Reusable for next year.
  - simple and easy to use.
