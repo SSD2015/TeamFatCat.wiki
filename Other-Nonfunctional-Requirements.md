@@ -1,8 +1,13 @@
 ## Performance Requirements
-* should be able to support more than 200 users in rush period.
 
-## Safety Requirements
+## Usability
+- The Application should be simple, easy to use and reusable for next year.
+- Designs that are easy to understand.
+
+## Reliability Requirements
+* Should be able to support 200 users at the same time.
 * should have backup if the system crash.
+* quickly recovery if the system crash.
 
 ## Security Requirements
 * Program should be very secure not to let anyone cheat.
