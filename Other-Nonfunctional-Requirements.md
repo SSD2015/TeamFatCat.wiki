@@ -1,7 +1,8 @@
 ## Performance Requirements
 
 ## Usability
-- The Application should be simple, easy to use and reusable for next year.
+- The Application should be simple, easy to use
+- reusable for next year.
 - Designs that are easy to understand.
 
 ## Reliability Requirements
@@ -14,4 +15,9 @@
 * All voters must identified themselves
 * Students should be able to edit only their own group information
 
-## Software Quality Attributes
+## Supportability Requirements
+- Most of application options are reconfigurable.
+- The data is stored in server.
+- Can be installed during eXceed camp.
+- Have web interface.
+- Have thai/english instructions
