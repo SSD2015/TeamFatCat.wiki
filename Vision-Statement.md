@@ -1,15 +1,20 @@
-## Background (introduction)
+## Background (introduction) & Customer Needs
 
-
-## Business Needs (requirement)
 
 ## Vision of the Solution
 ### Vision Statement
 ### Major features
+### Assumptions and Dependencies
+
 
 
 ## Scope and Limitation
+### Scope of Initial and Subsequent Releases
+### Limitations and Exclusions
 
+## Business Case
+### Stakeholder Profiles
+//===========================================
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
 
