@@ -1,9 +1,14 @@
-## Background
+## Background (introduction)
 
-## Vision
 
-## Scope
-## Business Case
+## Business Needs (requirement)
+
+## Vision of the Solution
+### Vision Statement
+### Major features
+
+
+## Scope and Limitation
 
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
