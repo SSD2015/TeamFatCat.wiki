@@ -1,3 +1,10 @@
+## Background
+
+## Vision
+
+## Scope
+## Business Case
+
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
 
