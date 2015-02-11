@@ -1,5 +1,9 @@
 ## Background (introduction) & Customer Needs
-Exceed Camp has been held during school holiday for computer and software engineering students to improve and develop their programming skills.
+Exceed Camp has been held during school holiday for computer and software engineering students to improve and develop their programming skills and understand how to cooperate in team. The students will be randomly divided into groups and join the activities during the camp. They have to work for a project and present it within 24 hours. After finish presenting the project, each team will show their work in the exhibition and the participants in Exceed Camp can give vote to the best project. The last year vote function used the provided computer which cannot move. So, the participants needed to walk to the computer, queue up and give votes.
+
+// continue tmr
+
+
 
 ## Vision of the Solution
 ### Vision Statement
