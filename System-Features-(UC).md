@@ -1,15 +1,15 @@
 ## Voter
 Primary Actor: Voter
-### UC1 : Log in 
-Voter starts using application. System requests the voter to log in his/her name and password. Voter enters his/her name and password. System verifies the entered name and password and logs the voter into the system.
+### UC1: Log in 
+Voter starts using application. System requests the voter to identify him/herself. Voter identifies self by entering credentials. System verifies the entered name and password and logs the voter into the system.
 
-### UC2 : View time left
+### UC2: View time left
 Voter sees the time left for voting.
 
-### UC3 : Verify provided symbols from booths
+### UC3 : Verify provided symbols from booths ''really?''
 Voter chooses verify mode and scans provided symbols from booth by using his/her device. System verifies that group has been unlocked. Voter can start voting this group. 
 
-### UC4 : Make votes
+### UC4: Make votes
 Voter sees group lists which show short description of each group. Voter selects group which was already unlocked. System shows project description and vote categories. Voter has to score to every vote categories. System confirms vote has been completed. 
 
 ### UC5 :  Edit vote score 
