@@ -7,20 +7,20 @@ Software that used to manage voting process and encourage voters to approach eve
 
 | | |
 |---|---|
-| The problem of | [describe the problem] |
-| affects | [the stakeholders affected by the problem] |
-| the impact of which is | [what is the impact of the problem?] |
-| a successful solution would be | [list some key benefits of a successful solution] |
+| The problem of | The participants will vote for each project in the Exceed Camp |
+| affects | Voters , Organizers |
+| the impact of which is | Voters should have a convenient way to vote and the organizers should handle the vote result easily |
+| a successful solution would be | - Have web application used for vote<br> - Can be used in any OS<br> - Voters can vote even walking by using mobile devices<br> - All voters are able to vote|
 
 #### Product Position Statement
 |||
 |---|---|
-| For | [target customer] |
-| Who | [statement of the need or opportunity] |
-| The (product name) | is a [product category] |
-| That | [statement of key benefit; that is, the compelling reason to buy] |
-| Unlike | [primary competitive alternative] |
-| Our product | [statement of primary differentiation] |
+| For | Organizers |
+| Who | - Want their Voters to vote easily<br> - Want to make sure that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote available via the web and mobile devices<br> - Want their vote result to be managed easily  |
+| The (product name) | is a 'eXceed Vote' |
+| That | - Simple and easy to use<br> - Have a good-looking interface <br> - The vote result can be managed easily <br> - Have a different categories of vote<br> - Voters tend to walk around the exhibition<br> - Reusable for next year |
+| Unlike | [primary competitive alternative] // < ???? จะไปเทียบกับใครที่ไหนนิ |
+| Our product | [statement of primary differentiation] // < ???? |
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
