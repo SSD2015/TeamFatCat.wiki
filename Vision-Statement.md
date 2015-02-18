@@ -50,9 +50,24 @@ During the exhibition of exceed camp, the local internet connection should be ab
 Exceed vote is a web application used for voting exceed projects which are created by students (participants of exceed camp). The instructors need the application to run on smartphones and vote the best projects while the participants walk around the exhibition. This application is different from the previous vote style which the participants have to use provided computer to give votes.
 
 #### Assumptions and Dependencies
+ - Assume that all of voter has a device.
+ - Assume that all of voter has a internet connected on his/her device.
+ - Assume that server does not crash when many voter used.
 
 ## Product Features
 The application shows the project description. So, the voters can decide which project they want to give votes by using their smartphones.
+#### Login 
+Voter who has KU account login with KU account otherwise login with a given account.
+#### Verify checkpoint
+Voter verify by using QR code, so voter can see information and vote for that project.
+#### Voting
+Voter can rate score of each categories(ex. graphic, fun, sound) to each project and can be change before time's up.
+#### Edit description
+Only team member can edit description and screenshot of the project that they own.
+#### Time limit for voting
+This app have time pop up that always show time limit for vote and can move to other position.
+#### Result of voting
+Only administrator can see scores of each team.
 
 ## Other Product Requirements
 #### Performance Requirements
