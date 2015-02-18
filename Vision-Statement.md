@@ -1,5 +1,5 @@
 ## Introduction
-<intro here>
+Software that used to manage voting process and encourage voters to approach every exceed projects.
 #### References
 
 ## Positioning
@@ -36,6 +36,7 @@
 | [Name the user type.] | [Briefly describe what they represent with respect to the system.] | [List the user's key responsibilities with regard to the system being developed; for example:<br> - captures details<br> - produces reports<br> - coordinates work<br> - and so on] | [If the user is not directly represented, identify which stakeholder is responsible for representing the user's interests.] |
 
 #### User Environment
+During the exhibition of exceed camp, the local internet connection should be able to access. The vote function has to unlock by using symbols of each booth which is already set up before the exhibition starts.
 
 #### Summary of Key Stakeholder or User Needs
 
@@ -44,10 +45,12 @@
 ## Product Overview
 
 #### Product Perspective
+Exceed vote is a web application used for voting exceed projects which are created by students (participants of exceed camp). The instructors need the application to run on smartphones and vote the best projects while the participants walk around the exhibition. This application is different from the previous vote style which the participants have to use provided computer to give votes.
 
 #### Assumptions and Dependencies
 
 ## Product Features
+The application shows the project description. So, the voters can decide which project they want to give votes by using their smartphones.
 
 ## Other Product Requirements
 
