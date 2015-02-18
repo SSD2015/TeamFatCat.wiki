@@ -18,6 +18,11 @@ Problem which occurred last year was some of students did not join the activity 
 
 ## Business Case
 ### Stakeholder Profiles
+| Stakeholder | Major Value | Attitudes | Major Interest | Constraits |
+| -------- |:-----------:| --------- | -------------- | ---------- |
+| Instructor | ... | ... | ... | ... |
+| Organizer | ... | ... | ... | ... | 
+| Student | ... | ... | ... | ... |
 //===========================================
 ## Who benefits from this project?
 Instructors, Students and visitor who participant of the eXceed camp.
