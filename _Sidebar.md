@@ -1,5 +1,9 @@
 * [[Home|Home]]
 
+## [[Vision Statement|Vision Statement]]
+1. [[Vision Statement|Vision Statement]]
+2. [[Use Cases|System Features (UC)]]
+
 ## [[Software Requirements Specification|Software Requirements Specification]]
 
 1. [[Introduction|Introduction]]
