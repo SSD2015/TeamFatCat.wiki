@@ -1,5 +1,9 @@
 ## Introduction
 Software that used to manage voting process and encourage voters to approach every exceed projects.
+
+#### Background 
+Exceed Camp is held during school holiday for computer and software engineering students to improve and develop their programming skills and understand how to cooperate in team. The students are randomly divided into groups and join the activities during the camp. They work for a project and present it within 24 hours. After finishing to present the project, each team shows their work in the exhibition and participants in Exceed Camp give vote to the best project. Last year vote function provided computers. Participants needed to walk to the computer, queued up and gave votes.
+
 #### References
 
 ## Positioning
@@ -16,7 +20,7 @@ Software that used to manage voting process and encourage voters to approach eve
 |||
 |---|---|
 | For | Organizers |
-| Who | - Want their Voters to vote easily<br> - Want to make sure that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote available via the web and mobile devices<br> - Want their vote result to be managed easily  |
+| Who | - Want their Voters to vote easily<br> - Want to ensures that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote available via the web and mobile devices<br> - Want their vote result to be managed easily  |
 | The (product name) | is a 'eXceed Vote' |
 | That | - Simple and easy to use<br> - Have a good-looking interface <br> - The vote result can be managed easily <br> - Have a different categories of vote<br> - Voters tend to walk around the exhibition<br> - Reusable for next year |
 | Unlike | [primary competitive alternative] // < ???? จะไปเทียบกับใครที่ไหนนิ |
@@ -24,25 +28,36 @@ Software that used to manage voting process and encourage voters to approach eve
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
-// คนสั่งงาน , คนโหวต , คนทำแอพ , คนนอกเยี่ยมชม
+// คนสั่งงาน < ภาควิชาคอม สั่งงาน, อนุมัติงบ บลาๆ 
+//คนโหวต , คนนอกเยี่ยมชม << เป็น user
+
+Present a summary list of non-user stakeholders with an interest in the development.
 
 | Name | Description | Responsibilities |
 |---|---|---|
-| [Name the stakeholder type.] | [Briefly describe the stakeholder.] | [Summarize the stakeholder's key responsibilities with regard to the system being developed; that is, their interest as a stakeholder. For example, this stakeholder:<br>- ensures that the system will be maintainable<br> - ensures that there will be a market demand for the product's features<br> - monitors the project's progress<br> - approves funding<br> - and so forth] |
+| Department of Computer Engineering | Faculty that students are currently studying| Department of Computer Engineering:<br> - approves funding<br> - monitors the project's progress<br> - place where Instuctor come from<br> |
+
      
 #### User Summary
-// instructor , organizer , students
+Present a summary list of all identified users.
 
 | Name | Description | Responsibilities | Stakeholder |
 |---|---|---|---|
-| [Name the user type.] | [Briefly describe what they represent with respect to the system.] | [List the user's key responsibilities with regard to the system being developed; for example:<br> - captures details<br> - produces reports<br> - coordinates work<br> - and so on] | [If the user is not directly represented, identify which stakeholder is responsible for representing the user's interests.] |
+| Organizer | students who organize the eXceed camp and take care of year 1 students | Organizer:<br> - manage the voting system<br> - ensures that the system will be maintainable<br> - monitors the vote's progress<br> - can vote | - Approved and received budget from Department of Computer Engineering |
+| Instructor | Kasetsart Universiry teachers and camp participation | Instructor:<br> - monitors the overall progress <br> - can vote  | - check the overall progress for Department of Computer Engineering |
+| Student | CPE and SKE year 1 students who create project and present in eXceed camp | Student:<br> - create their work for Voter to vote <br> - manage the project's information <br> - can vote | - |
+| Voter | Instructors, guest, students and organizers who vote the projects which is created by students | Voters:<br> - can vote <br> - primary users | - |
+
 
 #### User Environment
-During the exhibition of exceed camp, the local internet connection should be able to access. The vote function has to unlock by using symbols of each booth which is already set up before the exhibition starts.
+- Around 200 people in the exhibition of exceed camp
+- The local internet connection should be able to access
+- The voting function is already set up before the exhibition starts
+- Users are expected to have a browser-enabled device for vote in the exhibition. 
 
 #### Summary of Key Stakeholder or User Needs
 
-#### Alternatives and Competition
+#### Alternatives and Competition  
 
 ## Product Overview
 
