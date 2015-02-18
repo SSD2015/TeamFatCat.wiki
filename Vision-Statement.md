@@ -24,13 +24,13 @@ Software that used to manage voting process and encourage voters to approach eve
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
-
+// คนสั่งงาน , คนโหวต , คนทำแอพ , คนนอกเยี่ยมชม
 | Name | Description | Responsibilities |
 |---|---|---|
 | [Name the stakeholder type.] | [Briefly describe the stakeholder.] | [Summarize the stakeholder's key responsibilities with regard to the system being developed; that is, their interest as a stakeholder. For example, this stakeholder:<br>- ensures that the system will be maintainable<br> - ensures that there will be a market demand for the product's features<br> - monitors the project's progress<br> - approves funding<br> - and so forth] |
      
 #### User Summary
-
+// instructor , organizer , students
 | Name | Description | Responsibilities | Stakeholder |
 |---|---|---|---|
 | [Name the user type.] | [Briefly describe what they represent with respect to the system.] | [List the user's key responsibilities with regard to the system being developed; for example:<br> - captures details<br> - produces reports<br> - coordinates work<br> - and so on] | [If the user is not directly represented, identify which stakeholder is responsible for representing the user's interests.] |
