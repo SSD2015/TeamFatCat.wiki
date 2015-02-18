@@ -20,7 +20,7 @@ Exceed Camp is held during school holiday for computer and software engineering 
 |||
 |---|---|
 | For | Organizers |
-| Who | - Want their Voters to vote easily<br> - Want to ensures that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote available via the web and mobile devices<br> - Want their vote result to be managed easily  |
+| Who | - Want their Voters to vote easily<br> - Want to ensures that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote to be available via the mobile devices<br> - Want their vote result to be managed easily  |
 | The (product name) | is a 'eXceed Vote' |
 | That | - Simple and easy to use<br> - Have a good-looking interface <br> - The vote result can be managed easily <br> - Have a different categories of vote<br> - Voters tend to walk around the exhibition<br> - Reusable for next year |
 | Unlike | [primary competitive alternative] // < ???? จะไปเทียบกับใครที่ไหนนิ |
@@ -28,7 +28,7 @@ Exceed Camp is held during school holiday for computer and software engineering 
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
-// คนสั่งงาน < ภาควิชาคอม สั่งงาน, อนุมัติงบ บลาๆ 
+// คนสั่งงาน < ภาควิชาคอม สั่งงาน, อนุมัติงบ บลาๆ <br>
 //คนโหวต , คนนอกเยี่ยมชม << เป็น user
 
 Present a summary list of non-user stakeholders with an interest in the development.
@@ -43,21 +43,29 @@ Present a summary list of all identified users.
 
 | Name | Description | Responsibilities | Stakeholder |
 |---|---|---|---|
-| Organizer | students who organize the eXceed camp and take care of year 1 students | Organizer:<br> - manage the voting system<br> - ensures that the system will be maintainable<br> - monitors the vote's progress<br> - can vote | - Approved and received budget from Department of Computer Engineering |
+| Organizer | students who organize the eXceed camp and take care of year 1 students | Organizer:<br> - manage the voting system<br> - ensures that the system will be maintainable<br> - monitors the vote's progress<br> - can vote | - approved and received budget from Department of Computer Engineering |
 | Instructor | Kasetsart Universiry teachers and camp participation | Instructor:<br> - monitors the overall progress <br> - can vote  | - check the overall progress for Department of Computer Engineering |
 | Student | CPE and SKE year 1 students who create project and present in eXceed camp | Student:<br> - create their work for Voter to vote <br> - manage the project's information <br> - can vote | - |
 | Voter | Instructors, guest, students and organizers who vote the projects which is created by students | Voters:<br> - can vote <br> - primary users | - |
 
 
 #### User Environment
-- Around 200 people in the exhibition of exceed camp
+- Around 200 people are in the exhibition of exceed camp
 - The local internet connection should be able to access
 - The voting function is already set up before the exhibition starts
-- Users are expected to have a browser-enabled device for vote in the exhibition. 
+- Users are expected to have a browser-enabled device for vote in the exhibition
 
 #### Summary of Key Stakeholder or User Needs
+| Need | Priority | Concerns | Current Solution | Proposed Solutions |
+| ------- | ------ | ---------------| ------------------ | ------------------ |
+| Registration | High | Identify and collect vote result from Voters | Have to prepare account for vote | User from KU use KU account for login Guest user use an account that is provided from Organizer|
+| Vote | High | Vote can be cheated | - | Voters are required to identify themselves before vote, one account for one vote per project |
+| Vote time | Medium | Should have a limited time to start/end vote to collect vote result | Don't have time limit  | Have a limited time to vote |
+| Edit vote | Medium | The vote should be able to edit before time is up | - | Voters can edit their vote |
+| View time left | Low | see time left | - | Voters can now see the time left for voting |
 
-#### Alternatives and Competition  
+
+#### Alternatives and Competition  // < ???? 
 
 ## Product Overview
 
