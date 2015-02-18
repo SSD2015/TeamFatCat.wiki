@@ -58,19 +58,17 @@ Present a summary list of all identified users.
 #### Summary of Key Stakeholder or User Needs
 | Need | Priority | Concerns | Current Solution | Proposed Solutions |
 | ------- | ------ | ---------------| ------------------ | ------------------ |
-| Registration | High | Identify and collect vote result from Voters | Have to prepare account for vote | User from KU use KU account for login Guest user use an account that is provided from Organizer|
+| Registration | High | Identify and collect vote result from voters | Have to prepare account for vote | User from KU use KU account for login guest user use an account that is provided from organizer|
 | Vote | High | Vote can be cheated | - | Voters are required to identify themselves before vote, one account for one vote per project |
-| Vote time | Medium | Should have a limited time to start/end vote to collect vote result | Don't have time limit  | Have a limited time to vote |
-| Edit vote | Medium | The vote should be able to edit before time is up | - | Voters can edit their vote |
-| View time left | Low | see time left | - | Voters can now see the time left for voting |
+| Vote time | Medium | Should have limited time to collect vote result | Don't have time limit  | Have a limited time to vote |
+| Edit vote | Medium | The vote is editable during the vote time | - | Voters can edit their vote |
+| View time left | Low | see time left | - | Voters can now see countdown before voting time end |
 
-
-#### Alternatives and Competition  // < ???? 
 
 ## Product Overview
 
 #### Product Perspective
-Exceed vote is a web application used for voting exceed projects which are created by students (participants of exceed camp). The instructors need the application to run on smartphones and vote the best projects while the participants walk around the exhibition. This application is different from the previous vote style which the participants have to use provided computer to give votes.
+Exceed vote is a web application used for voting exceed projects. The instructors need the application to run on smartphones and can vote the best projects while the participants walk around the exhibition. This application is different from the previous vote style which the participants have to use provided computer to give votes.
 
 #### Assumptions and Dependencies
  - Assume that all of voter has a device.
@@ -94,15 +92,16 @@ Only administrator can see scores of each team.
 
 ## Other Product Requirements
 #### Performance Requirements
+* Should be able to support 200 users at the same time.
+
 #### Usability Requirements
 - The Application should be simple, easy to use
 - reusable for next year.
 - Designs that are easy to understand.
 
 #### Reliability Requirements
-* Should be able to support 200 users at the same time.
-* should have backup if the system crash.
-* quickly recovery if the system crash.
+* Should have backup if the system crash.
+* Quickly recovery if the system crash.
 
 #### Security Requirements
 * Program should be very secure not to let anyone cheat.
