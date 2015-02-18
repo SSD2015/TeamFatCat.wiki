@@ -1,7 +1,7 @@
-## Background (introduction) & Customer Needs
-Exceed Camp has been held during school holiday for computer and software engineering students to improve and develop their programming skills and understand how to cooperate in team. The students will be randomly divided into groups and join the activities during the camp. They have to work for a project and present it within 24 hours. After finish presenting the project, each team will show their work in the exhibition and the participants in Exceed Camp can give vote to the best project. The last year vote function used the provided computer which cannot move. So, the participants needed to walk to the computer, queue up and give votes.
+## Background and Customer Needs
+Exceed Camp is held during school holiday for computer and software engineering students to improve and develop their programming skills and understand how to cooperate in team. The students are randomly divided into groups and join the activities during the camp. They work for a project and present it within 24 hours. After finishing to present the project, each team shows their work in the exhibition and participants in Exceed Camp give vote to the best project. Last year vote function provided computers. Participants needed to walk to the computer, queued up and gave votes.
 
-// continue tmr
+Problem which occurred last year was some of students did not join the activity and stay in their team. They just walk to give votes without looking around the exhibition. For this year, instructor wants every students have to walk around the exhibition and participate in other projects. Instructor has requested a vote application which can be used by smartphone. Students can vote while they are walking. This will improve the security of system because one person can vote to each team one time and cannot cheat the votes. The result of the vote must be correctly calculated.
 
 
 
