@@ -71,7 +71,6 @@ Only administrator can see scores of each team.
 
 ## Other Product Requirements
 #### Performance Requirements
-
 #### Usability Requirements
 - The Application should be simple, easy to use
 - reusable for next year.
