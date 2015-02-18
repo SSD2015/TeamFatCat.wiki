@@ -11,20 +11,20 @@ Exceed Camp is held during school holiday for computer and software engineering 
 
 | | |
 |---|---|
-| The problem of | The participants will vote for each project in the Exceed Camp |
+| The problem of | Taking too long to let participants make votes using 1 computer |
 | affects | Voters , Organizers |
 | the impact of which is | Voters should have a convenient way to vote and the organizers should handle the vote result easily |
-| a successful solution would be | - Have web application used for vote<br> - Can be used in any OS<br> - Voters can vote even walking by using mobile devices<br> - All voters are able to vote|
+| a successful solution would be | Voters can vote from their own smartphones |
 
 #### Product Position Statement
 |||
 |---|---|
 | For | Organizers |
-| Who | - Want their Voters to vote easily<br> - Want to ensures that everyone are able to vote<br> - Like a good-looking interface that easy to use<br> - Want the vote to be available via the mobile devices<br> - Want their vote result to be managed easily  |
+| Who | - Want to make it easy for voters to vote<br>- Want to make sure that voters approach every projects before vote|
 | The (product name) | is a 'eXceed Vote' |
-| That | - Simple and easy to use<br> - Have a good-looking interface <br> - The vote result can be managed easily <br> - Have a different categories of vote<br> - Voters tend to walk around the exhibition<br> - Reusable for next year |
-| Unlike | [primary competitive alternative] // < ???? จะไปเทียบกับใครที่ไหนนิ |
-| Our product | [statement of primary differentiation] // < ???? |
+| That | - Voters can make a vote using their own smartphones<br>- Encourage voters to walk around the exhibition |
+| Unlike | The previous solutions used in previous exceed camp |
+| Our product | - Helps voters to vote by using their own smartphones |
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
@@ -43,10 +43,10 @@ Present a summary list of all identified users.
 
 | Name | Description | Responsibilities | Stakeholder |
 |---|---|---|---|
-| Organizer | students who organize the eXceed camp and take care of year 1 students | Organizer:<br> - manage the voting system<br> - ensures that the system will be maintainable<br> - monitors the vote's progress<br> - can vote | - approved and received budget from Department of Computer Engineering |
-| Instructor | Kasetsart Universiry teachers and camp participation | Instructor:<br> - monitors the overall progress <br> - can vote  | - check the overall progress for Department of Computer Engineering |
-| Student | CPE and SKE year 1 students who create project and present in eXceed camp | Student:<br> - create their work for Voter to vote <br> - manage the project's information <br> - can vote | - |
-| Voter | Instructors, guest, students and organizers who vote the projects which is created by students | Voters:<br> - can vote <br> - primary users | - |
+| Organizer | students who organize the eXceed camp and take care of year 1 students | - manage the voting system<br>- add projects<br>- ensure that the system will be maintainable<br> - monitor the vote's progress<br> - can vote | - approved and received budget from Department of Computer Engineering |
+| Instructor | Kasetsart Universiry instructors and camp participation |- monitors the overall progress <br> - can vote  | - check the overall progress for Department of Computer Engineering |
+| Student | CPE and SKE year 1 students who work on team project in eXceed camp | - edit the project's information<br>- can vote | - |
+| Voter | Instructors, guest, students and organizers who can vote for the best exceed projects | <br> - can vote <br> - primary users | - |
 
 
 #### User Environment
