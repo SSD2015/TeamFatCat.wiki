@@ -1,5 +1,8 @@
 #### Instructor
-Kasetsart Universiry teachers and invited expert
+Kasetsart Universiry teachers 
+
+#### Guest
+Visitor and invited expert
 
 #### Student
 CPE and SKE year 1 students who create project and present in eXceed camp
@@ -8,7 +11,7 @@ CPE and SKE year 1 students who create project and present in eXceed camp
 CPE and SKE year 2 students who organize the eXceed camp and take care of year 1 students
 
 #### Voter 
-Instructors, students and organizers who log in this application and make vote the projects which is created by students
+Instructors, guest, students and organizers who log in this application and make vote the projects which is created by students
 
 #### Group Member
 The students who is a part of team. They can edit the information of their own group in this application
