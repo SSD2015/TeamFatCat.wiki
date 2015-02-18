@@ -1,3 +1,60 @@
+## Introduction
+<intro here>
+#### References
+
+## Positioning
+#### Problem Statement
+
+| | |
+|---|---|
+| The problem of | [describe the problem] |
+| affects | [the stakeholders affected by the problem] |
+| the impact of which is | [what is the impact of the problem?] |
+| a successful solution would be | [list some key benefits of a successful solution] |
+
+#### Product Position Statement
+|||
+|---|---|
+| For | [target customer] |
+| Who | [statement of the need or opportunity] |
+| The (product name) | is a [product category] |
+| That | [statement of key benefit; that is, the compelling reason to buy] |
+| Unlike | [primary competitive alternative] |
+| Our product | [statement of primary differentiation] |
+
+## Stakeholder and User Descriptions  
+#### Stakeholder Summary
+
+| Name | Description | Responsibilities |
+|---|---|---|
+| [Name the stakeholder type.] | [Briefly describe the stakeholder.] | [Summarize the stakeholder's key responsibilities with regard to the system being developed; that is, their interest as a stakeholder. For example, this stakeholder:<br>- ensures that the system will be maintainable<br> - ensures that there will be a market demand for the product's features<br> - monitors the project's progress<br> - approves funding<br> - and so forth] |
+     
+#### User Summary
+
+| Name | Description | Responsibilities | Stakeholder |
+|---|---|---|---|
+| [Name the user type.] | [Briefly describe what they represent with respect to the system.] | [List the user's key responsibilities with regard to the system being developed; for example:<br> - captures details<br> - produces reports<br> - coordinates work<br> - and so on] | [If the user is not directly represented, identify which stakeholder is responsible for representing the user's interests.] |
+
+#### User Environment
+
+#### Summary of Key Stakeholder or User Needs
+
+#### Alternatives and Competition
+
+## Product Overview
+
+#### Product Perspective
+
+#### Assumptions and Dependencies
+
+## Product Features
+
+## Other Product Requirements
+
+
+# Old one
+----------------------------------------------------------------------------
+
 ## Background and Customer Needs
 Exceed Camp is held during school holiday for computer and software engineering students to improve and develop their programming skills and understand how to cooperate in team. The students are randomly divided into groups and join the activities during the camp. They work for a project and present it within 24 hours. After finishing to present the project, each team shows their work in the exhibition and participants in Exceed Camp give vote to the best project. Last year vote function provided computers. Participants needed to walk to the computer, queued up and gave votes.
 
