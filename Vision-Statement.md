@@ -28,8 +28,6 @@ Exceed Camp is held during school holiday for computer and software engineering 
 
 ## Stakeholder and User Descriptions  
 #### Stakeholder Summary
-// คนสั่งงาน < ภาควิชาคอม สั่งงาน, อนุมัติงบ บลาๆ <br>
-//คนโหวต , คนนอกเยี่ยมชม << เป็น user
 
 Present a summary list of non-user stakeholders with an interest in the development.
 
