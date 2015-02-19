@@ -1,3 +1,7 @@
+## Mock Up
+
+[[ img/mockup/mockup.jpg | height = 1200px ]]
+
 ## User Interfaces
 
 [[ img/mockup/1.jpg | height = 800px ]]
