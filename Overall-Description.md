@@ -5,12 +5,13 @@ Exceed vote is a web application used for voting exceed projects which are creat
 The application shows the project description. So, the voters can decide which project they want to give votes by using their smartphones. 
 
 ## User Classes and Characteristics
-#####Voters
+##### Voters
 The participant has ability to vote
 - 1.1 Students can edit their group description
 - 1.2 Organizers 
-- 1.3 Instructors 
-#####Visitors
+- 1.3 Instructors
+
+##### Visitors
 The outsider has no ability to vote but can access the application to see the results after the voting results announce
 
 ## Operating Environment
