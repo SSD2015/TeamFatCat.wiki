@@ -75,6 +75,7 @@ Exceed vote is a web application used for voting exceed projects. The instructor
 
 ## Product Features
 The application shows the project description. So, the voters can decide which project they want to give votes by using their smartphones.
+
 #### Login
 Voter who has KU account login with KU account otherwise login with a given account.
 #### Verify checkpoint
@@ -87,6 +88,8 @@ Only team member can edit their projects information.
 This app have time that always show time limit for vote.
 #### Result of voting
 Only administrator can see scores of each team.
+
+[[ img/mockup/mockup.jpg | height = 1200px ]]
 
 ## Other Product Requirements
 #### Performance Requirements
