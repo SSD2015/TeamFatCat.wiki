@@ -24,3 +24,6 @@ The range of vote which voters give from 1 star to 5 star
 
 #### Time Duration
 Time limit for voting which is started and ended by administrator.
+
+#### Unlock
+Voter goes to the booth in exhibition and enter the code or symbol provided in the booth. The system will verify that this voter had been to this booth and let the voter give vote for this project.
