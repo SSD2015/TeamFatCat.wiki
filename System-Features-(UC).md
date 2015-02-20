@@ -6,7 +6,7 @@ Voter starts using application. System requests the voter to identify him/hersel
 ### UC2: View time left
 Voter sees the time left for voting.
 
-### UC3 : Verify provided symbols from booths ''really?''
+### UC3 : Verify provided symbols from booths 
 Voter chooses verify mode and scans provided symbols from booth by using his/her device. System verifies that group has been unlocked. Voter can start voting this group. 
 
 ### UC4: Make votes
