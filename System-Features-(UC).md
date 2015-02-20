@@ -4,7 +4,7 @@ Primary Actor: Voter
 Voter starts using application. System requests the voter to identify him/herself. Voter identifies self by entering credentials. System verifies the entered name and password and logs the voter into the system.
 
 ### UC2: View time left
-Voter sees the time left for voting.
+Voter starts using application. Voter sees the time left at every pages of application. So, voter can give vote before time is up
 
 ### UC3 : Verify provided symbols from booths 
 Voter chooses verify mode and scans provided symbols from booth by using his/her device. System verifies that group has been unlocked. Voter can start voting this group. 
