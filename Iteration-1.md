@@ -1,1 +1,3 @@
-Our group decided to use Maria Database and [Digital Ocean](https://www.digitalocean.com/) for server [click here](http://128.199.70.167/)
+Our group decided to use [Maria Database](https://mariadb.org/) and [Digital Ocean](https://www.digitalocean.com/) for server [click here](http://128.199.70.167/)
+
+First of all, we studied how to code java, html and SQL for play framework. Then, started the login, user, project and vote function. Login page showed two simple blanks to input username and password which are already provided in database and a button to verify username. We designed login page by using [ฺBootstrap](http://getbootstrap.com/). User page could only add one type of user which is Student, and fill in username, password, first name, last name, year and major. These attributes were stored in database.
