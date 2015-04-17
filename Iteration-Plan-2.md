@@ -1,0 +1,3 @@
+- User can hold type and 
+- Team page can create new team and add members into team
+- Project page can add new project and team
