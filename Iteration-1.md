@@ -6,6 +6,6 @@ First of all, we studied how to code java, html and SQL for play framework. Then
 
 **User page** could only be added one type of user which is Student, and fill in username, password, first name, last name, year and major. These attributes were stored in database. When we added a user, the page showed all of the users in database. We didn't design UI for this page. 
 
-**Vote page** designed for voting one project and presented types of vote category. Voter selected the range of vote from 1-5. After submit the vote, it was kept in database.
+**Vote page** designed for voting one project and presented types of vote category. Each of category can not adjust the range of score (fixed scores were provided). After submit the vote, it was kept in database.
 
 **Project page** showed the blank to input name of the project and button to submit. The project was kept in database.
