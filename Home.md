@@ -17,8 +17,8 @@
 3. [[Iteration Plan 3|Iteration Plan 3]]
 
 ## [[Iteration Summary|Iteration Summary]]
-1. [[Iteration 1|Iteration 1]]
-2. [[Iteration 2|Iteration 2]]
-3. [[Iteration 3|Iteration 3]]
+1. [[Iteration Summary 1|Iteration Summary 1]]
+2. [[Iteration Summary 2|Iteration Summary 2]]
+3. [[Iteration Summary 3|Iteration Summary 3]]
 
 Appendix A: [[Glossary|Appendix A: Glossary]]
