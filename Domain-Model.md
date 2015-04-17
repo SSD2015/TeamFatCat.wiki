@@ -1,1 +1,1 @@
-[[ img/domain_model.jpg ]]
+![](https://cloud.githubusercontent.com/assets/6860777/7195401/22bd33f6-e4e9-11e4-9edd-c1193cb33d11.png)
