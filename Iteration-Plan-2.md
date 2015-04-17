@@ -1,3 +1,9 @@
-- User can hold type and 
-- Team page can create new team and add members into team
-- Project page can add new project and team
+- Create Team Page to add new team to database
+- Create AddProject Page to add new project to database
+- Add users to team
+- Delete users from team
+- Add team to project
+- Create Vote Category Page to add new category
+- Every category can be voted
+- Adjust vote score from fixed score (1) to 0-5
+- Calculate sum score of each vote category and show on project page
